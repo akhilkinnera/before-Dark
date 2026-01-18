@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact the NAU Nanotechnology Core Facility. Reach out for research collaborations, equipment reservation, or general inquiries.">
+    <meta name="theme-color" content="#002454">
+    <title>Contact Us | NAU Nano</title>
+    <link rel="icon" href="https://www.nau.edu/wp-content/uploads/2018/10/cropped-favicon-32x32.png" sizes="32x32">
+
+    <!-- Google Fonts: Roboto (Clean/Modern) and Open Sans (Legible Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background-color: var(--nau-blue);
+            padding: var(--space-3xl) 0 var(--space-xl);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .contact-grid {
+            margin-top: var(--space-3xl);
+            margin-bottom: var(--space-3xl);
+        }
+
+        .form-container {
+            background: var(--gray-50);
+            padding: var(--space-xl);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--gray-200);
+        }
+
+        .form-group {
+            margin-bottom: var(--space-md);
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: var(--space-xs);
+            font-weight: 600;
+            color: var(--nau-blue);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--gray-300);
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--nau-gold);
+            box-shadow: 0 0 0 3px rgba(250, 192, 26, 0.2);
+        }
+
+        .info-card {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-md);
+            padding: var(--space-lg);
+            margin-bottom: var(--space-md);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .info-icon {
+            width: 24px;
+            height: 24px;
+            fill: var(--nau-gold);
+            margin-bottom: var(--space-sm);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+
+    <div class="main-nav-container container">
+        <a href="index.html" class="brand-logo">
+            <div class="brand-text">
+                <span class="nau">Northern Arizona</span>
+                <span class="dept">Nanotechnology Core Facility</span>
+            </div>
+        </a>
+
+        <button class="mobile-toggle" aria-label="Open Menu">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+            </svg>
+        </button>
+
+        <nav class="nav-menu">
+            <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+            <div class="nav-item"><a href="#" class="nav-link">Research</a></div>
+            <div class="nav-item"><a href="#" class="nav-link">Equipment</a></div>
+            <div class="nav-item"><a href="#" class="nav-link">Faculty</a></div>
+            <div class="nav-item"><a href="#" class="nav-link">Facilities</a></div>
+            <div class="nav-item"><a href="contact.html" class="nav-link text-gold"
+                    style="border-bottom-color: var(--nau-gold);">Contact</a></div>
+        </nav>
+    </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Have questions about our facility, equipment, or research? We'd love to hear from you.</p>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="container contact-grid">
+            <div class="grid grid-2 gap-xl">
+
+                <!-- Contact Form -->
+                <div>
+                    <div class="form-container">
+                        <h2 style="color: var(--nau-blue); margin-bottom: var(--space-lg);">Send us a Message</h2>
+                        <form action="#" method="POST"
+                            onsubmit="event.preventDefault(); alert('Thank you for your message! We will get back to you shortly.');">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" class="form-control" placeholder="Jane Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" class="form-control" placeholder="jane.doe@example.com"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <select id="subject" class="form-control">
+                                    <option>General Inquiry</option>
+                                    <option>Equipment Reservation</option>
+                                    <option>Research Collaboration</option>
+                                    <option>Student Opportunities</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" class="form-control" rows="5" placeholder="How can we help you?"
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h2 style="color: var(--nau-blue); margin-bottom: var(--space-lg);">Contact Information</h2>
+
+                    <div class="info-card">
+                        <svg class="info-icon" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                        </svg>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 5px;">Location</h3>
+                        <p style="margin-bottom: 0px; font-weight: 600;">Engineering Building 69</p>
+                        <p style="margin-bottom: 0; color: var(--gray-600);">2112 S Huffer Ln<br>Flagstaff, AZ 86011</p>
+                    </div>
+
+                    <div class="info-card">
+                        <svg class="info-icon" viewBox="0 0 24 24">
+                            <path
+                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 5px;">Email</h3>
+                        <p style="margin-bottom: 0; color: var(--gray-600);"><a href="mailto:semicon.lab@nau.edu"
+                                style="color: var(--nau-blue); text-decoration: underline;">semicon.lab@nau.edu</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <svg class="info-icon" viewBox="0 0 24 24">
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                        </svg>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 5px;">Phone</h3>
+                        <p style="margin-bottom: 0; color: var(--gray-600);">928-523-0000</p>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3257.6710777726466!2d-111.65691068475257!3d35.18744698031244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872d8f683220c38f%3A0x66487fb6663273!2sEngineering%20Building!5e0!3m2!1sen!2sus!4v1629485741234!5m2!1sen!2sus"
+                            width="100%" height="300"
+                            style="border:0; border-radius: var(--radius-md); box-shadow: var(--shadow-md);"
+                            allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="NAU.png" style="filter: brightness(0) invert(1);" alt="NAU Logo White"
+                        onerror="this.style.display='none'">
+                    <p style="color: rgba(255,255,255,0.7); max-width: 300px;">The Microelectronics Processing,
+                        Characterization, and Testing Lab is dedicated to advancing semiconductor education and
+                        research.</p>
+                    <div class="social-row">
+                        <a href="#" class="social-icon"><svg viewBox="0 0 24 24">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg></a>
+                        <a href="#" class="social-icon"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                </path>
+                            </svg></a>
+                        <a href="#" class="social-icon"><svg viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg></a>
+                        <a href="#" class="social-icon"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>The Lab</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About NAU Nano</a></li>
+                        <li><a href="#">Facilities Map</a></li>
+                        <li><a href="#">Equipment List</a></li>
+                        <li><a href="#">Safety Manual</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Academics</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Undergraduate Courses</a></li>
+                        <li><a href="#">Graduate Research</a></li>
+                        <li><a href="#">Certificate Programs</a></li>
+                        <li><a href="#">Student Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Industry Partners</a></li>
+                        <li><a href="#">Alumni Network</a></li>
+                        <li><a href="#">Support NAU Nano</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+                <p>&copy; 2026 Northern Arizona University. All Rights Reserved.</p>
+                <div style="display:flex; gap:15px;">
+                    <a href="#" style="color:rgba(255,255,255,0.5); text-decoration:none;">Nondiscrimination</a>
+                    <a href="#" style="color:rgba(255,255,255,0.5); text-decoration:none;">Accessibility</a>
+                    <a href="#" style="color:rgba(255,255,255,0.5); text-decoration:none;">Privacy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
